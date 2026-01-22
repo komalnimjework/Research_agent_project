@@ -1,0 +1,8 @@
+langchain
+langchain-community
+duckduckgo-search
+yfinance
+chromadb
+pypdf
+python-dotenv
+openai
